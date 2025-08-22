@@ -1,0 +1,91 @@
+<!DOCTYPE html> 
+<!-- Define que o documento é HTML5 -->
+
+<html lang="pt-br"> 
+<!-- Início do documento HTML, com idioma definido como português do Brasil -->
+
+<head> 
+    <!-- Cabeçalho do documento: informações de configuração, não aparecem na página -->
+    
+    <meta charset="UTF-8"> 
+    <!-- Define o conjunto de caracteres como UTF-8 (suporta acentos e caracteres especiais) -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- Faz a página se ajustar a diferentes tamanhos de tela (responsividade) -->
+    
+    <title>Calculadora de medias</title> 
+    <!-- Título da aba do navegador -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body> 
+    <div class="container">
+        <!-- Corpo da página: tudo que aparece visualmente para o usuário -->
+
+    <header> 
+        <!-- Cabeçalho da página: geralmente logo, título ou menu -->
+        
+        <img src="./images/logo.png" alt="capelo e diploma"> 
+        <!-- Imagem exibida no topo (aqui, logo da calculadora). 
+            O atributo alt descreve a imagem caso ela não carregue -->
+        
+        <h1>Calculadora de medias</h1> 
+        <!-- Título principal da página -->
+    </header>
+
+    <form action="" id="form-atividade"> 
+        <!-- Formulário para o usuário inserir dados -->
+        
+        <input type="text" id="nome-atividade" required placeholder="Nome da atividade"> 
+        <!-- Campo de texto: obrigatório (required), com dica "Nome da atividade" -->
+        
+        <input type="number" id="nota-atividade" required placeholder="Nota atividade" min="0" max="10"> 
+        <!-- Campo numérico: obrigatório, com valores limitados entre 0 e 10 -->
+        
+        <button type="submit">Adicionar +</button> 
+        <!-- Botão para enviar o formulário -->
+    </form>
+
+    <table cellspacing= "0"> 
+        <!-- Início da tabela -->
+        
+        <thead> 
+            <!-- Cabeçalho da tabela -->
+            <tr> 
+                <!-- Linha do cabeçalho -->
+                <th>nome da atividade</th> 
+                <!-- Cabeçalho da primeira coluna -->
+                
+                <th>nota da atividade</th> 
+                <!-- Cabeçalho da segunda coluna -->
+                
+                <th>Aprovado?</th> 
+                <!-- Cabeçalho da terceira coluna -->
+            </tr>
+        </thead>
+
+        <tbody> 
+        
+        </tbody>
+
+        <tfoot> 
+            <!-- Rodapé da tabela: resumo ou cálculos finais -->
+            <tr> 
+                <td>media final</td> 
+                <!-- Primeira célula: texto "média final" -->
+                
+                <td id="media-final-valor">---</td> 
+                <!-- Segunda célula: valor da média -->
+                
+                <td id="media-final-resultado">---</td> 
+                <!-- Terceira célula: resultado final -->
+            </tr>
+        </tfoot>
+    </table>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
